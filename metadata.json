@@ -1,0 +1,6 @@
+{
+  "name": "SomTech Marketplace",
+  "description": "An advanced, interactive multi-language technology store with a 3D showcase, merchant analytics dashboard, real-time AI chatbot, and Somali/English language switcher.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
